@@ -1,4 +1,4 @@
-# [Google GitHub actions: Setup Cloud SDK Client](https://github.com/google-github-actions)
+https://github.com/google-github-actions/setup-cloud-sdk/issues/new/choose# [Google GitHub actions: Setup Cloud SDK Client](https://github.com/google-github-actions)
 
 Setup Cloud SDK for GitHub Actions API client for Node.js
 
